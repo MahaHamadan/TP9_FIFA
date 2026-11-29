@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 138" role="img" aria-label="PARIS crest">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10204a"/>
+      <stop offset="1" stop-color="#f5f7ff"/>
+    </linearGradient>
+    <filter id="soft"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".25"/></filter>
+  </defs>
+  <g filter="url(#soft)">
+    <circle cx="60" cy="62" r="50" fill="url(#g)" stroke="#e63a52" stroke-width="4"/><circle cx="60" cy="62" r="41" fill="none" stroke="#f5f7ff" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M25 86 C45 96 75 96 95 86" fill="none" stroke="#e63a52" stroke-opacity=".65" stroke-width="2"/>
+    <circle cx="60" cy="38" r="15" fill="#e63a52" fill-opacity=".16" stroke="#e63a52" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="60" y="44" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-size="16" font-weight="800" fill="#e63a52">PSG</text>
+    <text x="60" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.2" fill="#f5f7ff">PARIS</text>
+    <text x="60" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.5" font-weight="600" letter-spacing="1" fill="#f5f7ff" fill-opacity=".72">SAINT-GERMAIN</text>
+  </g>
+</svg>

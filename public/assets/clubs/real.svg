@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 138" role="img" aria-label="MADRID crest">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f2e7"/>
+      <stop offset="1" stop-color="#d5b45a"/>
+    </linearGradient>
+    <filter id="soft"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".25"/></filter>
+  </defs>
+  <g filter="url(#soft)">
+    <circle cx="60" cy="62" r="50" fill="url(#g)" stroke="#102e52" stroke-width="4"/><circle cx="60" cy="62" r="41" fill="none" stroke="#d5b45a" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M25 86 C45 96 75 96 95 86" fill="none" stroke="#102e52" stroke-opacity=".65" stroke-width="2"/>
+    <circle cx="60" cy="38" r="15" fill="#102e52" fill-opacity=".16" stroke="#102e52" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="60" y="44" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-size="16" font-weight="800" fill="#102e52">RMA</text>
+    <text x="60" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.2" fill="#d5b45a">MADRID</text>
+    <text x="60" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.5" font-weight="600" letter-spacing="1" fill="#d5b45a" fill-opacity=".72">REAL</text>
+  </g>
+</svg>

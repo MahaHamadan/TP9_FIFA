@@ -1,0 +1,474 @@
+/* ============================================================
+   RESPONSIVE REFINEMENTS
+   ============================================================ */
+
+@media (max-width: 1199.98px) {
+  .landing-hero__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(330px, 0.75fr);
+    gap: 40px;
+  }
+
+  .hero-title {
+    font-size: clamp(5rem, 10vw, 8rem);
+  }
+
+  .hero-fixture {
+    max-width: 360px;
+    padding: 18px;
+  }
+
+  .hero-fixture__team strong {
+    font-size: 0.64rem;
+  }
+
+  .league-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .league-card {
+    min-height: 255px;
+  }
+
+  .lp-section__head {
+    gap: 25px;
+  }
+
+  .agenda-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .agenda-card:last-child {
+    display: none;
+  }
+
+  .landing-footer__links {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .landing-nav__links {
+    display: none;
+  }
+
+  .landing-nav__actions {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .landing-hero__inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 55px;
+    padding-bottom: 35px;
+  }
+
+  .landing-hero__copy {
+    max-width: 650px;
+  }
+
+  .hero-fixture {
+    justify-self: start;
+    max-width: 470px;
+  }
+
+  .hero-title {
+    font-size: clamp(5.4rem, 13vw, 8.8rem);
+  }
+
+  .hero-fixture__team strong {
+    font-size: 0.7rem;
+  }
+
+  .landing-hero {
+    min-height: auto;
+  }
+
+  .landing-hero__footer {
+    padding-top: 18px;
+  }
+
+  .lp-platform__grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .preview-panel {
+    max-width: 560px;
+  }
+
+  .lp-section__head {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 17px;
+    margin-bottom: 32px;
+  }
+
+  .lp-section__head > p {
+    margin: 0;
+    max-width: 520px;
+  }
+
+  .lp-text-link {
+    justify-self: start;
+    margin: 0;
+  }
+
+  .results-strip {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .landing-footer__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-footer__links {
+    justify-self: start;
+    margin-top: 8px;
+  }
+
+  .landing-footer__meta {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .landing-nav {
+    padding-top: 18px;
+    padding-bottom: 14px;
+    gap: 12px;
+  }
+
+  .landing-nav__actions {
+    gap: 9px;
+  }
+
+  .landing-nav__login {
+    display: none;
+  }
+
+  .brand__mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand__mark svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .brand__name {
+    font-size: 1.1rem;
+  }
+
+  .brand__tagline {
+    font-size: 0.41rem;
+  }
+
+  .landing-nav > .landing-nav__brand .brand__tagline {
+    display: none;
+  }
+
+  .hero-kicker {
+    margin-bottom: 19px;
+    font-size: 0.57rem;
+  }
+
+  .hero-title {
+    font-size: clamp(4.3rem, 18vw, 7rem);
+    letter-spacing: -0.03em;
+  }
+
+  .hero-subtitle {
+    margin: 21px 0 24px;
+    font-size: 0.82rem;
+    line-height: 1.65;
+  }
+
+  .hero-actions .btn {
+    padding: 0.82rem 1.15rem;
+    font-size: 0.74rem;
+  }
+
+  .hero-proof {
+    margin-top: 24px;
+    padding-top: 17px;
+  }
+
+  .landing-hero__inner {
+    padding-top: 42px;
+  }
+
+  .hero-fixture {
+    max-width: 100%;
+  }
+
+  .landing-hero__footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .hero-numbers {
+    gap: 14px 22px;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+
+  .landing-ticker span {
+    padding: 10px 17px;
+    font-size: 0.72rem;
+  }
+
+  .lp-section {
+    padding-top: 62px;
+    padding-bottom: 62px;
+  }
+
+  .lp-section__head h2,
+  .lp-platform__copy h2 {
+    font-size: clamp(2.8rem, 10vw, 4rem);
+  }
+
+  .league-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .league-card {
+    min-height: 250px;
+  }
+
+  .lp-platform {
+    padding-top: 62px;
+    padding-bottom: 62px;
+  }
+
+  .feature-item {
+    padding: 10px 0;
+  }
+
+  .preview-panel {
+    padding: 13px;
+  }
+
+  .agenda-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agenda-card:last-child {
+    display: flex;
+  }
+
+  .result-mini {
+    flex-basis: 100%;
+  }
+
+  .lp-cta {
+    padding-bottom: 60px;
+  }
+
+  .lp-cta__inner {
+    padding: 30px 22px;
+    border-radius: 13px;
+  }
+
+  .lp-cta__inner h2 {
+    font-size: clamp(2.9rem, 11vw, 4rem);
+  }
+
+  .landing-footer__inner {
+    padding-top: 35px;
+    padding-bottom: 20px;
+  }
+
+  .landing-footer__links {
+    gap: 40px;
+  }
+
+  .auth-visual__content h1 {
+    font-size: clamp(3.2rem, 10vw, 5rem);
+  }
+
+  .not-found-page__header {
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  .not-found-page__content {
+    padding-bottom: 55px;
+  }
+
+  .page-heading h1 {
+    font-size: clamp(2.15rem, 8vw, 3rem);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .metric-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric-strip__identity {
+    grid-column: 1 / -1;
+    border-left: 0 !important;
+    border-bottom: 1px solid var(--fh-line);
+  }
+
+  .metric-strip > div:not(.metric-strip__identity) {
+    border-top: 1px solid var(--fh-line);
+  }
+
+  .metric-strip > div:nth-child(even) {
+    border-left: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .match-list-item {
+    grid-template-columns: 38px minmax(0, 1fr) 76px;
+    gap: 9px;
+    padding: 9px;
+  }
+
+  .match-list-item__date {
+    padding-right: 7px;
+  }
+
+  .match-list-item__meta,
+  .match-list-item__arrow {
+    display: none;
+  }
+
+  .match-list-item__score {
+    justify-self: end;
+  }
+
+  .match-list-item__team strong {
+    font-size: 0.68rem;
+  }
+
+  .match-list-item__win,
+  .match-list-item__status {
+    display: none;
+  }
+
+  .metric-strip strong {
+    font-size: 1.4rem;
+  }
+
+  .metric-strip__identity strong {
+    font-size: 1.25rem;
+  }
+
+  .metric-strip > div {
+    min-height: 67px;
+    padding: 11px 14px;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .metric-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .metric-strip > div {
+    min-height: 62px;
+    padding: 9px 11px;
+  }
+
+  .metric-strip small {
+    font-size: 0.52rem;
+  }
+
+  .metric-strip strong {
+    font-size: 1.2rem;
+  }
+
+  .metric-strip__identity {
+    min-height: 74px !important;
+  }
+}
+
+
+@media (max-width: 575.98px) {
+  .landing-nav__actions .btn {
+    padding: 0.58rem 0.75rem;
+    font-size: 0.63rem;
+  }
+
+  .landing-nav > .landing-nav__brand .brand__copy {
+    display: none;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-proof__avatars {
+    display: none;
+  }
+
+  .hero-proof {
+    padding-top: 15px;
+  }
+
+  .landing-ticker span {
+    gap: 15px;
+  }
+
+  .lp-section__head h2,
+  .lp-platform__copy h2 {
+    font-size: 2.75rem;
+  }
+
+  .lp-section__head > p {
+    font-size: 0.78rem;
+  }
+
+  .league-card {
+    padding: 17px;
+  }
+
+  .league-card h3 {
+    font-size: 1.55rem;
+  }
+
+  .agenda-card__date {
+    flex-basis: 57px;
+  }
+
+  .agenda-card__body {
+    padding: 9px 10px;
+  }
+
+  .lp-cta__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lp-cta__actions .btn {
+    width: 100%;
+  }
+
+  .landing-footer__links {
+    gap: 30px;
+  }
+
+  .landing-footer__meta {
+    font-size: 0.5rem;
+  }
+
+  .auth-legal {
+    font-size: 0.5rem;
+  }
+}
